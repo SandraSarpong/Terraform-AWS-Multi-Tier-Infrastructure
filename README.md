@@ -23,7 +23,6 @@ This project demonstrates **infrastructure as code** by building a real, working
 ### Deploy
 ```bash
 git clone <this-repo>
-cd terraform-learn
 terraform init
 terraform apply
 ```
@@ -109,15 +108,15 @@ You don't specify this order—Terraform reads your resource references and buil
 ## File Structure
 
 ```
-terraform-learn/
-├── rds.tf              # All resource definitions
+Terraform-AWS-Multi-Tier-Infrastructure/
+├── main.tf              # All resource definitions
 ├── terraform.tfstate   # State file (git-ignored in production)
 ├── .terraform/         # Downloaded provider plugins
 ├── .terraform.lock.hcl # Dependency lock file
 └── README.md           # This file
 ```
 
-### rds.tf Breakdown
+### main.tf Breakdown
 
 - **data "aws_ami"**: Looks up the latest Amazon Linux 2 AMI (no hardcoded IDs)
 - **aws_vpc**: Creates isolated network
@@ -228,20 +227,5 @@ Before using this in real work:
 - [ ] Add load balancer in front of EC2
 
 ---
-
-## Resources
-
-- [Terraform AWS Provider Docs](https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
-- [Terraform State Management](https://www.terraform.io/language/state)
-- [AWS VPC Concepts](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)
-- [RDS Subnet Groups](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.WorkingWithRDSSubnets.html)
-
 ---
-
-## License
-
-MIT — use freely, modify as needed.
-
----
-
 **Built with Terraform 1.9+**
