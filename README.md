@@ -200,19 +200,6 @@ Check:
 
 Run `terraform plan` to verify what Terraform thinks should exist.
 
----
-
-## Next Steps (After This Project)
-
-1. **Add an internet gateway** so EC2 can reach the public internet
-2. **Move to remote state** (S3 backend) so multiple people can share infrastructure
-3. **Use variables** instead of hardcoded values (CIDR blocks, instance types, etc.)
-4. **Split into modules** (separate files for networking, compute, database)
-5. **Add monitoring** (CloudWatch alarms, auto-scaling)
-6. **Implement CI/CD** (GitHub Actions runs `terraform plan` on pull requests)
-
----
-
 ## Production Checklist
 
 Before using this in real work:
@@ -226,6 +213,3 @@ Before using this in real work:
 - [ ] Put EC2 in an autoscaling group
 - [ ] Add load balancer in front of EC2
 
----
----
-**Built with Terraform 1.9+**
